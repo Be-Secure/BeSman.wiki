@@ -2,6 +2,6 @@
 
 ## Tool analysis reports.
 
-* Comparison between Trivy, Grype, Anchore-Engine
+* Security Summary of Trivy, Grype, Anchore-Engine
 
 
