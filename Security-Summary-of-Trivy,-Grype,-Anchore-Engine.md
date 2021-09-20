@@ -82,23 +82,19 @@ o Container image, python3.4-alpine, alpine-3.12.8 [All]
 ### Sample screenshots:
 
 Trivy (Scanning image Python:3.4-alpine)
-
-
+![trivy_python](./src/images/Trivy_py_alpine.PNG)
 
 Trivy (Scanning image Alpine-3.12.8)
-
-
-
+![trivy_alpine_img](./src/images/Trivy_py_alpine.PNG)
 
 Trivy (Scanning Docker/K8 file)
-
-
-
-Grype (Scanning image Python:3.4-alpine
-
-
+![trivy_docker](./src/images/Trivy_yml.PNG)
 
 Grype (Scanning image Python:3.4-alpine
+![grype_python_alpine](./src/images/Grpe_py_alpine.PNG)
+
+Grype (Scanning image Python:3.4-alpine
+![grype_python](./src/images/Grpe_alpine.PNG)
 
 
 ## Issues Raised:
