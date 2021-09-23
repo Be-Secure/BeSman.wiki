@@ -116,11 +116,3 @@ Based on the evaluation we have conducted, Trivy tool is recommended as open sou
 
 3. More/complete information while scanning.
 
-
-## Future Plan:
-
-There are 2 more container security tools which is yet to be analyzed among the forked projects under container security.
-
-1. Clair
-
-2. Syft
