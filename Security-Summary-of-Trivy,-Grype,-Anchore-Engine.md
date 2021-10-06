@@ -7,9 +7,11 @@ Container security is the use of security tools and policies to protect the cont
 
 Even, during development of docker file, it is of great importance that it should be threat free in order to have a safe execution. To achieve this safe execution, the configuration along with the docker image also needs to be assessed.
 
+For this analysis, we brought 3 applications, which is Trivy, Anchore-engine, Grype that comes under 'Open-source Security Tool' tech stack under [Be-Secure tech stacks](https://be-secure.github.io/Be-Secure/tech_stack.html).
+
 ## Objective:
 
-Understand and evaluate a set of identified open source container security tools to shortlist the best suited ones for consumption
+Understand and evaluate a set of identified open source container security tools to shortlist the best suited ones for consumption. And therefor the key focus area of this document is to find the best tool among below. 
 
 1. Trivy
 
