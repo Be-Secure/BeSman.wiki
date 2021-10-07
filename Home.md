@@ -18,5 +18,5 @@ This wiki main page will give you an overview of the tools/toolset analyzed, its
 | 2  | CodeQL                       | Analysis based on advance features | Ongoing     |  
 | 3  | sonatype-lift                | Analysis based on advance features | Not started |  
 | 4  | WhiteSource Cure             | Analysis based on advance features | Not started |  
-| 5  |                              |                                 |             |  
+| 5  | Gitlab - security            | Analysis based on advance security features | Not started             |  
 | 6  |                              |                                 |             | 
