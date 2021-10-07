@@ -18,5 +18,5 @@ This wiki main page will give you an overview of the analyzed tools/toolset, its
 | 2  | CodeQL                       | Analysis based on advance features | [Ongoing](https://github.com/Be-Secure/BeSman/wiki/Analysis-on-CodeQL)     |  
 | 3  | sonatype-lift                | Analysis based on advance features | Not started |  
 | 4  | WhiteSource Cure             | Analysis based on advance features | Not started |  
-| 5  | Gitlab - security            | Analysis based on advance security features | Not started             |  
+| 5  | Gitlab - security            | Analysis based on advanced security features | Not started             |  
 | 6  |                              |                                 |             | 
