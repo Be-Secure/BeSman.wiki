@@ -1,14 +1,16 @@
 ## Introduction:
-It is a analysis engine used by developers to automate security checks and security researchers for various analysis on the threats. This tool is developed by GitHub to automate security checks. 
+CodeQL basically a analysis engine used by developers to automate security checks and security researchers for various analysis on the threats. This tool is developed by GitHub to automate security checks. 
 
 ### There are two main ways to use CodeQL analysis for code scanning:
 
-* Add the CodeQL workflow to your repository. This uses the github/codeql-action to run the CodeQL CLI. For more information, see "Setting up code scanning for a repository."
+* Add the CodeQL workflow to repository. This uses the github/codeql-action to run the CodeQL CLI.
 
-* Run the CodeQL CLI directly in an external CI system and upload the results to GitHub. For more information, see "About CodeQL code scanning in your CI system ."
+* Run the CodeQL CLI directly in an external CI system and upload the results to GitHub.
 
 
 ## Objective:
+  Identify the tool capabilities in details and test these features with proper test codebases to validate these in a experimental approach. 
+  Observe, is there any deviation from the what documented with test result. Identify other tools with similar features. 
 
 
 ## Salient features of Application/Utility:
@@ -35,10 +37,13 @@ above code is expected to pull out all the else empty else  block
 
 
 ## Evaluation methodology:
+<br><br><br>
 
 
 
 ## Evaluation criteria:
+<br><br><br>
+
 
 
 ## Sample Entities to be tested:
@@ -47,14 +52,14 @@ Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreen
 
 
 ## Observations:
-
+<br><br><br>
 
 
 ## Sample screenshot:
-
+<br><br><br>
 
 
 ## Issue raised:
-
+<br><br><br>
 
 ## Summary:
