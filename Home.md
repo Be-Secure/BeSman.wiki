@@ -8,14 +8,14 @@ This analysis helps in handpicking the right tools/or combination of tools for s
 * Drawback listing
 * Comparison with same kind.
 
-This wiki main page will give you an overview of the tools/toolset analyzed, its status(whether the analysis completed) and this status will act as a link which will take you the description/analysis page. One more cool feature is that, analysis will be updated again based on the release of new version(only major releases considered) of same utility/app so the 'status' is bidirectional, which means the 'finished' state can go back to 'in progress' to update the analysis details of new version. 
+This wiki main page will give you an overview of the analyzed tools/toolset, its status(whether the analysis completed) and this status will act as a link which will take you to the description/analysis page. One more cool feature is, analysis will be a continuous process based on the release of new version(only major releases considered) of same utility/app and therefore the 'status' is bidirectional, which means the 'finished' state can go back to 'in progress' to update the analysis details of new version. 
 
 ## Tool analysis reports.
 
 | Sl | Contents for analysis        | Type of analysis                | Status      |  
 | -- | ---------------------------- | ------------------------------- | ----------- |  
 | 1  | Trivy, Grype, Anchore-Engine | Comparison                      | [Completed](https://github.com/Be-Secure/BeSman/wiki/Security-Summary-of-Trivy,-Grype,-Anchore-Engine)   |  
-| 2  | CodeQL                       | Analysis based on advance features | Ongoing     |  
+| 2  | CodeQL                       | Analysis based on advance features | [Ongoing](https://github.com/Be-Secure/BeSman/wiki/Analysis-on-CodeQL)     |  
 | 3  | sonatype-lift                | Analysis based on advance features | Not started |  
 | 4  | WhiteSource Cure             | Analysis based on advance features | Not started |  
 | 5  | Gitlab - security            | Analysis based on advance security features | Not started             |  
