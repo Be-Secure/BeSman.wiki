@@ -1,12 +1,6 @@
 ## Introduction:
 CodeQL basically an analysis engine used by developers to automate security checks and security researchers for various analysis on vulnerabilities. This tool is developed by GitHub to automate security checks. 
 
-### There are two main ways to use CodeQL analysis for code scanning:
-
-   * Add the CodeQL workflow to repository. This uses the github/codeql-action to run the CodeQL CLI.
-
-   * Run the CodeQL CLI directly in an external CI system and upload the results to GitHub.
-
 
 ## Objective:
   Identify the tool capabilities in details and test these features with proper test codebases to validate these in a experimental approach. 
