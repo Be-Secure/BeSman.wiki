@@ -112,9 +112,5 @@ Based on the evaluation we have conducted, Trivy tool is recommended as open sou
 
 ### Key factors driving this decision are
 
-1. Number of forks
-
-2. Commit rate
-
-3. More/complete information while scanning.
+1. More/complete information while scanning.
 
