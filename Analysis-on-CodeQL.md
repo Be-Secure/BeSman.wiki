@@ -40,11 +40,10 @@ above code is expected to pull out all the empty else block
 
 ## Evaluation methodology:
 <br>
-1. Use single block of Javascript with complex data flow and test codeql against this script. 
-2. Use vulnerable set up code (eg. code with hardcoded password) check whether codeql able to detect it.
-3. Prepare and test complex/nested queries and apply the same to test scripts.
-4. Repeat the test against other languages. 
-
+1. Use single block of code with complex data flow and test codeql against this script. <br>
+2. Use vulnerable set up code (eg. code with hardcoded password), check whether codeql able to detect it.<br>
+3. Prepare and test complex/nested queries and apply the same to test scripts.<br>
+4. Repeat the test against multiple languages. <br>
 
 ## Evaluation criteria:
 <br>
