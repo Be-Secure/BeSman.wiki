@@ -14,7 +14,14 @@ CodeQL treats code like data, allowing the security developer to find potential 
 CodeQL supports both compiled and interpreted languages, and can find vulnerabilities and errors in code that's written in the supported languages.
 C/C++ , C#, GO, Java, JavaScript/TypeScript, Python
 
-Easy for a person with OOP ideas to implement searches/scanning with the application codebase. 
+Easy for a person with OOP ideas to implement searches/scanning with the application codebase.
+
+CodeQL ships with extensive libraries to empower variant analysis
+- Static analysis
+- Data Flow Analysis
+- Taint Analysis
+- CFG Analysis
+with ample of supported languages, including C/C++, C#, Java, Javascript, Python
 
 ## Expected Outcome:
 Return the all code patterns based on analysis criteria. 
@@ -32,12 +39,19 @@ above code is expected to pull out all the empty else block
 
 
 ## Evaluation methodology:
-<br><br><br>
-
+<br>
+1. Use single block of Javascript with complex data flow and test codeql against this script. 
+2. Use vulnerable set up code (eg. code with hardcoded password) check whether codeql able to detect it.
+3. Prepare and test complex/nested queries and apply the same to test scripts.
+4. Repeat the test against other languages. 
 
 
 ## Evaluation criteria:
-<br><br><br>
+<br>
+Run codeql for multiple analysis with pre-defined data to ensure it is able to bring all the result. 
+
+this analysis includes, 
+static, dataflow, taint and cfg analysis. 
 
 
 
@@ -46,14 +60,35 @@ Used VScode-codeql-starter repository for getting multiple custom quires to be t
 Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreens/js.
 
 
+
+
 ## Observations:
-<br><br><br>
+<br>
+
 
 
 ## Sample screenshot:
 <br><br><br>
+<pic1_regex search with below query>
+```
+import javascript
+import DataFlow
+import DataFlow::PathGraph
 
+class EvalTaint extends TaintTracking::Configuration {
+  EvalTaint() { this = "EvalTaint" }
 
+  override predicate isSource(Node node) { node instanceof RemoteFlowSource }
+
+  override predicate isSink(Node node) { node = globalVarRef("eval").getACall().getArgument(0) }
+}
+
+from EvalTaint cfg, PathNode source, PathNode sink
+where cfg.hasFlowPath(source, sink)
+select sink.getNode(), source, sink, "Eval with user-controlled input from $@.", source.getNode(),
+  "here"
+
+```
 ## Issue raised:
 <br><br><br>
 
