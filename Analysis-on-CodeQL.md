@@ -62,6 +62,7 @@ Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreen
 
 
 ## Observations:
+The query returning the matched pattern mentioned in the codeQL. 
 <br>
 
 
