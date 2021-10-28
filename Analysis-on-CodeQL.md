@@ -69,7 +69,8 @@ The query returning the matched pattern mentioned in the codeQL.
 
 ## Sample screenshot:
 <br><br><br>
-<pic1_regex search with below query>
+![CodeQL JS pattern detection](https://github.com/Be-Secure/BeSman/blob/master/src/images/codeql_js_error.PNG)
+
 ```
 import javascript
 import DataFlow
