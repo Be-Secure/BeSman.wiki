@@ -30,6 +30,7 @@ Upon code commit, project dependencies are searched for approved and blacklisted
 ## Expected Outcome:
 ## <br><br>
 ## Evaluation methodology:
+Run the Gitlab CI with each set of security modules, towards a block of vulnerable code or an application code base. 
 ## <br><br>
 ## Evaluation criteria:
 ## <br><br>
