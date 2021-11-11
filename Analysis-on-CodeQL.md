@@ -58,7 +58,17 @@ static, dataflow, taint and cfg analysis.
 Used VScode-codeql-starter repository for getting multiple custom quires to be tested against vulnerable code. <br>
 Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreens/js.
 
+## Different languages and corresponding sample CodeQL code 
 
+### Python 
+```	
+import python
+
+from If ifstmt, Stmt pass
+where pass = ifstmt.getStmt(0) and
+  pass instanceof Pass
+select ifstmt, "This 'if' statement is redundant."
+```
 
 
 ## Observations:
