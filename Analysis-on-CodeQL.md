@@ -69,6 +69,37 @@ where pass = ifstmt.getStmt(0) and
   pass instanceof Pass
 select ifstmt, "This 'if' statement is redundant."
 ```
+### Ruby
+```
+import ruby
+
+from IfExpr ifexpr
+where
+  not exists(ifexpr.getThen())
+select ifexpr, "This 'if' expression is redundant."
+```
+
+### Go
+```
+import go
+
+from Method m, Variable recv, Write w, Field f
+where
+  recv = m.getReceiver() and
+  w.writesField(recv.getARead(), f, _) and
+  not recv.getType() instanceof PointerType
+select w, "This update to " + f + " has no effect, because " + recv + " is not a pointer."
+```
+
+### C++
+```
+import cpp
+
+from IfStmt ifstmt, Block block
+where ifstmt.getThen() = block and
+  block.getNumStmt() = 0
+select ifstmt, "This 'if' statement is redundant."
+```
 
 
 ## Observations:
