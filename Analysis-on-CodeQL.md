@@ -79,6 +79,8 @@ where
 select ifexpr, "This 'if' expression is redundant."
 ```
 
+above code is expected to pull out all the empty else block 
+
 ### Go
 ```
 import go
