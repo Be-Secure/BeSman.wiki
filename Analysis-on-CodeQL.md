@@ -23,6 +23,8 @@ CodeQL ships with extensive libraries to empower variant analysis
 - CFG Analysis
 with ample of supported languages, including C/C++, C#, Java, Javascript, Python
 
+## How to install and configure
+
 ## Expected Outcome:
 Return the all code patterns based on analysis criteria. 
  
@@ -38,6 +40,9 @@ eg.
 above code is expected to pull out all the empty else block 
 
 
+
+
+
 ## Evaluation methodology:
 <br>
 1. Use single block of code with complex data flow and test codeql against this script. <br>
@@ -51,7 +56,6 @@ Run codeql for multiple analysis with pre-defined data to ensure it is able to b
 
 this analysis includes, 
 static, dataflow, taint and cfg analysis. 
-
 
 
 ## Sample Entities to be tested:
