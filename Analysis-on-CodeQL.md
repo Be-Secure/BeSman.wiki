@@ -107,7 +107,7 @@ select ifstmt, "This 'if' statement is redundant."
 
 ## Observations:
 The query returning the matched pattern mentioned in the codeQL. Currently supported language include, 
-
+```
 C/C++
 C#
 Go
@@ -115,7 +115,7 @@ Java
 JavaScript/TypeScript
 Python
 Ruby
-
+```
 <br>
 
 ## Sample screenshot:
