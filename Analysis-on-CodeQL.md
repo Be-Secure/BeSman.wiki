@@ -40,9 +40,6 @@ eg.
 above code is expected to pull out all the empty else block 
 
 
-
-
-
 ## Evaluation methodology:
 <br>
 1. Use single block of code with complex data flow and test codeql against this script. <br>
@@ -109,10 +106,17 @@ select ifstmt, "This 'if' statement is redundant."
 
 
 ## Observations:
-The query returning the matched pattern mentioned in the codeQL. 
+The query returning the matched pattern mentioned in the codeQL. Currently supported language include, 
+
+C/C++
+C#
+Go
+Java
+JavaScript/TypeScript
+Python
+Ruby
+
 <br>
-
-
 
 ## Sample screenshot:
 <br><br><br>
