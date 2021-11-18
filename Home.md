@@ -16,7 +16,7 @@ This wiki main page will give you an overview of the analyzed tools/toolset, its
 | -- | ---------------------------- | ------------------------------- | ----------- |  
 | 1  | Trivy, Grype, Anchore-Engine | Comparison                      | [Completed](https://github.com/Be-Secure/BeSman/wiki/Security-Summary-of-Trivy,-Grype,-Anchore-Engine)   |  
 | 2  | CodeQL                       | Analysis based on advance features | [Ongoing](https://github.com/Be-Secure/BeSman/wiki/Analysis-on-CodeQL)     |  
-| 3  | sonatype-lift                | Analysis based on advance features | Ongoing |  
+| 3  | Sonatype-lift                | Analysis based on advance features | Ongoing |  
 | 4  | WhiteSource Cure             | Analysis based on advance features | Not started |  
 | 5  | Gitlab - security            | Analysis based on advanced security features | [Ongoing](https://github.com/Be-Secure/BeSman/wiki/Analysis-on-Gitlab-Security)            |  
 | 6  |                              |                                 |             | 
