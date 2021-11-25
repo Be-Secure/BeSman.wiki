@@ -25,6 +25,24 @@ with ample of supported languages, including C/C++, C#, Java, Javascript, Python
 
 ## How to install and configure
 
+### Fetch and unarchive the CodeQL zip file
+
+```
+1. *https://github.com/github/codeql-cli-binaries/releases/download/v2.7.1/codeql-linux64.zip*
+2. unzip codeql-linux64.zip
+```
+
+### Run  below  command to check weather the binary start working. 
+```./codeql --version ```
+
+### Get the sample Codeql queries from below repository 
+```git clone https://github.com/github/codeql```
+
+Note: rename the codeql repo as unzipped file also having the same name. 
+
+
+
+
 ## Expected Outcome:
 Return the all code patterns based on analysis criteria. 
  
