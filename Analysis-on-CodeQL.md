@@ -40,6 +40,17 @@ with ample of supported languages, including C/C++, C#, Java, Javascript, Python
 
 Note: rename the codeql repo as unzipped file also having the same name. 
 
+### Create data base
+
+* CodeQL analysis relies on extracting relational data from code and using it to build a CodeQL database.
+* CodeQL databases contain all of the important information about a codebase 
+* This can be analyzed by executing CodeQL queries against it.
+
+```
+../codeql/codeql database create /home/vagrant/js-db3 --language=javascript
+```
+
+in the above example, ```/home/vagrant/js-db3``` is the database path and ```--language``` is language selection flag.
 
 
 
