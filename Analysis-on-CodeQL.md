@@ -28,7 +28,7 @@ with ample of supported languages, including C/C++, C#, Java, Javascript, Python
 ### Fetch and unarchive the CodeQL zip file
 
 ```
-1. *https://github.com/github/codeql-cli-binaries/releases/download/v2.7.1/codeql-linux64.zip*
+1. https://github.com/github/codeql-cli-binaries/releases/download/v2.7.1/codeql-linux64.zip
 2. unzip codeql-linux64.zip
 ```
 
@@ -53,8 +53,45 @@ Note: rename the codeql repo as unzipped file also having the same name.
 in the above example, ```/home/vagrant/js-db3``` is the database path and ```--language``` is language selection flag.
 
 
+### Analysis this database with CodeQL query
 
-## Expected Outcome:
+With help of the a query statement either from the query repo we cloned or with any custom query one can scan the code base. 
+
+```codeql database analyze <db_path> <query_path> --format=<which format we needed> --output=<where to get the data>```
+
+default format will be csv
+
+example 
+```
+vagrant@node:~/codeql_home/codeql$ ./codeql database analyze /home/vagrant/js-db3 codeql-repo/javascript/ql/src/Declarations/UnusedVariable.ql --format=csv --output=/home/vagrant/codeql_home/codeql/js-csv-result
+```
+```
++ ./codeql database analyze /home/vagrant/js-db3 codeql-repo/javascript/ql/src/Declarations/UnusedVariable.ql --format=csv --output=/home/vagrant/codeql_home/codeql/js-csv-result
+Running queries.
+Compiling query plan for /home/vagrant/codeql_home/codeql/codeql-repo/javascript/ql/src/Declarations/UnusedVariable.ql.
+        Compiling upgrade for /home/vagrant/codeql_home/codeql/codeql-repo/javascript/ql/src/Declarations/UnusedVariable.ql
+[1/1 comp 1m5s] Compiled /home/vagrant/codeql_home/codeql/codeql-repo/javascript/ql/src/Declarations/UnusedVariable.ql.
+Starting evaluation of codeql/javascript-queries/Declarations/UnusedVariable.ql.
+[1/1 eval 22.8s] Evaluation done; writing results to codeql/javascript-queries/Declarations/UnusedVariable.bqrs.
+Shutting down query evaluator.
+```
+
+### check the result
+
+Result will be loaded under the file which we mentioned in ```output path``` while executing the command 
+eg. ```output=/home/vagrant/codeql_home/codeql/js-csv-result```
+
+```
+vagrant@node:~/codeql_home/codeql$ cat js-csv-result.csv
+
+"Unused variable, import, function or class","Unused variables, imports, functions or classes may be a symptom of a bug and should be examined carefully.","recommendation","Unused variable module.","/bes_theme/assets/javascripts/lunr/wordcut.js","1","370","1","375"
+"Unused variable, import, function or class","Unused variables, imports, functions or classes may be a symptom of a bug and should be examined carefully.","recommendation","Unused variable exports.","/bes_theme/assets/javascripts/lunr/wordcut.js","1","377","1","383"
+"Unused variable, import, function or class","Unused variables, imports, functions or classes may be a symptom of a bug and should be examined carefully.","recommendation","Unused variable glob.","/bes_theme/assets/javascripts/lunr/wordcut.js","64","5","64","8"
+"Unused variable, import, function or class","Unused variables, imports, functions or classes may be a symptom of a bug and should be examined carefully.","recommendation","Unused variable WordcutCore.","/bes_theme/assets/javascripts/lunr/wordcut.js","308","5","308","15"
+
+```
+
+## Sample codeql queries:
 Return the all code patterns based on analysis criteria. 
  
 eg.
@@ -66,29 +103,7 @@ eg.
       block.getNjumStmt() = 0
       select ifStmt
 ```
-above code is expected to pull out all the empty else block 
-
-
-## Evaluation methodology:
-<br>
-1. Use single block of code with complex data flow and test codeql against this script. <br>
-2. Use vulnerable set up code (eg. code with hardcoded password), check whether codeql able to detect it.<br>
-3. Prepare and test complex/nested queries and apply the same to test scripts.<br>
-4. Repeat the test against multiple languages. <br>
-
-## Evaluation criteria:
-<br>
-Run codeql for multiple analysis with pre-defined data to ensure it is able to bring all the result. 
-
-this analysis includes, 
-static, dataflow, taint and cfg analysis. 
-
-
-## Sample Entities to be tested:
-Used VScode-codeql-starter repository for getting multiple custom quires to be tested against vulnerable code. <br>
-Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreens/js.
-
-## Different languages and corresponding sample CodeQL code 
+above code is expected to pull out all the empty else block.
 
 ### Python 
 ```	
@@ -132,6 +147,26 @@ where ifstmt.getThen() = block and
   block.getNumStmt() = 0
 select ifstmt, "This 'if' statement is redundant."
 ```
+
+
+## Evaluation methodology:
+<br>
+1. Use single block of code with complex data flow and test codeql against this script. <br>
+2. Use vulnerable set up code (eg. code with hardcoded password), check whether codeql able to detect it.<br>
+3. Prepare and test complex/nested queries and apply the same to test scripts.<br>
+4. Repeat the test against multiple languages. <br>
+
+## Evaluation criteria:
+<br>
+Run codeql for multiple analysis with pre-defined data to ensure it is able to bring all the result. 
+
+this analysis includes, 
+static, dataflow, taint and cfg analysis. 
+
+
+## Sample Entities to be tested:
+Used VScode-codeql-starter repository for getting multiple custom quires to be tested against vulnerable code. <br>
+Initial test codebase, https://github.com/jobyko/BesRepoViz/tree/main/mockscreens/js.
 
 
 ## Observations:
