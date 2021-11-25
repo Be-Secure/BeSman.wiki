@@ -46,6 +46,23 @@ Note: rename the codeql repo as unzipped file also having the same name.
 * CodeQL databases contain all of the important information about a codebase 
 * This can be analyzed by executing CodeQL queries against it.
 
+syntax
+```codeql database create <path> --language=<select language>```
+
+currently available language includes, 
+
+```
+C/C++
+C#
+Go
+Java
+JavaScript/TypeScript
+Python
+Ruby
+```
+
+
+
 ```
 ../codeql/codeql database create /home/vagrant/js-db3 --language=javascript
 ```
