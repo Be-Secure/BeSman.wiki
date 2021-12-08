@@ -23,9 +23,7 @@ Vulnerability Management<br>
 View, triage, trend, track, and resolve vulnerabilities detected in your applications.
 
 License Compliance<br>
-Upon code commit, project dependencies are searched for approved and blacklisted licenses defined by custom policies per project. Software licenses being used are identified if they are not within policy. This scan relies on an open source tool, LicenseFinder and license analysis results are shown in-line for every merge request for immediate resolution.
-
-
+Upon code commit, project dependencies are searched for approved and blacklisted licenses defined by custom policies per project. Software licenses being used are identified if they are not within policy. This scan relies on an open source tool, LicenseFinder and license analysis results are shown in-line for every merge request for immediate resolution. 
 ## <br><br>
 ## Expected Outcome:
 ## <br><br>
