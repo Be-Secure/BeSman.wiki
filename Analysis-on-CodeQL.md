@@ -222,6 +222,19 @@ select sink.getNode(), source, sink, "Eval with user-controlled input from $@.",
   "here"
 
 ```
+
+## CodeQL in view of Be-Secure
+
+Combining the Be-Secure platform with CodeQL, the major benefits for the stakeholders within the open source supply chain are –
+
+* Visibility on the latest security stature of the open source project – both upstream and downstream
+
+* Access to customized playbooks to perform specific security assessment and verification activities at every stage of the supply chain. This helps to save time and effort to perform these activities
+
+* Access to a collaborative platform for engaging the security experts and community developers to work on addressing the security needs of open source projects
+
+* Leverage customized security environments from Be-Secure to enhance security competency among the community developers
+
 ## Issue raised:
 <br><br><br>
 
