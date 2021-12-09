@@ -6,7 +6,7 @@ SonarQube is a Code Quality Assurance tool that collects and analyzes source cod
 ####  Supported languages/projects:
 SonarQube is written in java but it can analyze and manage code of more than 20 programming languages, including c/c++, PL/SQL, Cobol etc through plugins. Plugins extend the functionality of SonarQube. More than 50 plugins are available.
  
-Currently supported Language list: <br><br>
+Currently supported Language list <br><br>
 
 | Java       | Go     | Scala       | PL/SQL |
 | -----------|---------|------------|---------- |
@@ -17,7 +17,7 @@ Currently supported Language list: <br><br>
 | TypeScript | Kotlin | Objective-C | XML    |
 | Python     | Ruby   | PL/I        |        |
 
-#### Code sections of Sonar covers, 
+#### Code sections of Sonar covers 
 
 * Architecture and Design
 
