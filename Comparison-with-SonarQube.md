@@ -7,7 +7,7 @@ GitHub Link : [SonarQube](https://github.com/SonarSource/sonarqube)
 ### Features
 
 ####  Supported languages/projects:
-SonarQube is written in java but it can analyze and manage code of more than 20 programming languages, including c/c++, PL/SQL, Cobol etc through plugins. Plugins extend the functionality of SonarQube. More than 50 plugins are available.
+SonarQube is written in java but it can analyze and manage code of more than 27 programming languages, including c/c++, PL/SQL, Cobol etc through plugins. Plugins extend the functionality of SonarQube. More than 50 plugins are available.
  
 Currently supported Language list <br><br>
 
@@ -84,7 +84,7 @@ The Queries or QL (Query Language) are where developers or (security) researcher
 
 | Feature                 | SonarQube                                                                                                 | CodeQL                                                                                                       |
 | ----------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Supported language      | Support for 20+ language including,<br>C, C++, Java, JavaScript, PHP, GO, Python                          | Currently supporting 7 language.<br>C/C++<br>C#<br>Go<br>Java<br>JavaScript/TypeScript<br>Python<br>Ruby<br> |
+| Supported language      | Support for 27 language including,<br>C, C++, Java, JavaScript, PHP, GO, Python                          | Currently supporting 7 language.<br>C/C++<br>C#<br>Go<br>Java<br>JavaScript/TypeScript<br>Python<br>Ruby<br> |
 | flexibility of scanning | Since many querying mechanism are already integrated with application less flexibility compared to Codeql | Fairly good amount flexibility as query is set up by the user                                                |
 | Complexity              | less complex, mostly UI based                                                                             | complex, command line based.                                                                                 |
 | Efficiency              | Since there some limitation in setting up user defined query. Comparatively efficiency low.               | good efficiency, if a person who knows codeql well can write good ql queries and make a good scanning.       |
