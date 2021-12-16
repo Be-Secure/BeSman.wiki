@@ -1,5 +1,7 @@
 ### Introduction
-SonarQube is a Code Quality Assurance tool that collects and analyzes source code, and provides reports for the code quality of your project. It combines static and dynamic analysis tools and enables quality to be measured continually over time. Everything from minor styling choices, to design errors are inspected and evaluated by SonarQube. <br>
+**SonarQube** 
+
+It is a Code Quality Assurance tool that collects and analyzes source code, and provides reports for the code quality of your project. It combines static and dynamic analysis tools and enables quality to be measured continually over time. Everything from minor styling choices, to design errors are inspected and evaluated by SonarQube. <br>
 GitHub Link : [SonarQube](https://github.com/SonarSource/sonarqube)
 
 ### Features
@@ -34,8 +36,27 @@ Currently supported Language list <br><br>
 
 * Comments
 
+#### How it works
 
-What is CodeQL
+SonarQube Server comprising of the following processes:
+	Web Servers for developers which allows managers to browse quality snapshots and configure the SonaQube instances
+	
+	Search Server based on Elastic search to back searches from the UI
+	
+	Compute engine server in charge of processing code analysis reports and saving them in the SonarQube database
+SonarQube Database which stores:
+
+	* The configuration of the SonarQube instance
+	
+	* The quality snapshots of projects, views, etc.
+	
+SonarQube plugins installed on the server, possibly including language, SCM, integration, authentication, and governance plugins
+SonarScanners running on Build/Continuous integration servers to analyze a project.
+
+
+
+**CodeQL**
+
 CodeQL basically an analysis engine used by developers to automate security checks and security researchers for various analysis on vulnerabilities. This tool is developed by GitHub to automate security checks.
 
 #### How it works
