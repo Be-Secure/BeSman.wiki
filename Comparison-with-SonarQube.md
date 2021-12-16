@@ -55,6 +55,15 @@ SonarScanners running on Build/Continuous integration servers to analyze a proje
 
 
 
+| Feature/Critiria                          | SonarQube                                                                                                |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Supported language                        | Support for 20+ language including,<br>C, C++, Java, Javascript, PHP, GO, Python                         |
+| flexibility of scanning                    | Since many querying mechanism are already integrated with application less flexibility for adding extra query methods or alter existing queries |
+| Complexity                                | Mostly UI based, less complex                                                                         |
+| User friendliness status                        | User friendly                                                                                            |
+| Language knowledge/mandatory prerequisite | only info requried is to the steps to run application/scanning                                                          |
+
+
 **CodeQL**
 
 CodeQL basically an analysis engine used by developers to automate security checks and security researchers for various analysis on vulnerabilities. This tool is developed by GitHub to automate security checks.
@@ -80,13 +89,10 @@ Both the Engine and Database working closely together in the form of the CLI
 
 The Queries or QL (Query Language) are where developers or (security) researchers define what parts of the code they want to identify (Sources and Sinks) and create configurations for data flows to return the specified flows in an application they are looking for. CodeQL Queries are, at there core, a way of querying data from a CodeQL Database to return a set of result.
 
-### Comparison with CodeQL
-
-| Feature                 | SonarQube                                                                                                 | CodeQL                                                                                                       |
-| ----------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Supported language      | Support for 27 language including,<br>C, C++, Java, JavaScript, PHP, GO, Python                          | Currently Supporting 7 language.<br>C/C++<br>C#<br>Go<br>Java<br>JavaScript/TypeScript<br>Python<br>Ruby<br> |
-| Flexibility of scanning | Since many querying mechanism are already integrated with application and it is a tedious task to alter it, SonarQue has less flexibility compared to Codeql | Fairly good amount flexibility as query is set up by the user                                                |
-| Complexity              | Less complex, mostly UI based                                                                             | Complex, command line based.                                                                                 |
-| Efficiency              | Since there some limitation in setting up user defined query. Comparatively efficiency low.               | Good efficiency, if a person who knows codeql well can write good ql queries and make a good scanning.       |
-| User friendliness       | User friendly                                                                                             | Less user friendly due to its complex set up and way of usage.                                               |
-| Language knowledge      | Only info needed is to run application/scanning                                                           | Need good knowledge in writing Codeql queries.                                                               |
+| Feature/Criteria                          | CodeQL                                                                                                       |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Supported language                        | Currently supporting 7 language.<br>C/C++<br>C#<br>Go<br>Java<br>JavaScript/TypeScript<br>Python<br>Ruby<br> |
+| flexibility of scanning                    | Fairly good amount flexibility as query is set up by the user                                                |
+| Complexity                                | Complex, command line based.                                                                                 |
+| User friendliness                         | less user friendly due to its complex set up and way of usage.                                               |
+| Language knowledge/mandatory prerequisite | Need good knowledge in writing Codeql queries.                                                               |
