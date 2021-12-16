@@ -60,3 +60,12 @@ Both the Engine and Database working closely together in the form of the CLI
 The Queries or QL (Query Language) are where developers or (security) researchers define what parts of the code they want to identify (Sources and Sinks) and create configurations for data flows to return the specified flows in an application they are looking for. CodeQL Queries are, at there core, a way of querying data from a CodeQL Database to return a set of result.
 
 ### Comparison with CodeQL
+
+| Feature                 | SonarQube                                                                                                 | CodeQL                                                                                                       |
+| ----------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Supported language      | Support for 20+ language including,<br>C, C++, Java, JavaScript, PHP, GO, Python                          | Currently supporting 7 language.<br>C/C++<br>C#<br>Go<br>Java<br>JavaScript/TypeScript<br>Python<br>Ruby<br> |
+| flexibility of scanning | Since many querying mechanism are already integrated with application less flexibility compared to Codeql | Fairly good amount flexibility as query is set up by the user                                                |
+| Complexity              | less complex, mostly UI based                                                                             | complex, command line based.                                                                                 |
+| Efficiency              | Since there some limitation in setting up user defined query. Comparatively efficiency low.               | good efficiency, if a person who knows codeql well can write good ql queries and make a good scanning.       |
+| User friendliness       | user friendly                                                                                             | less user friendly due to its complex set up and way of usage.                                               |
+| language knowledge      | only info needed is to run application/scanning                                                           | Need good knowledge in writing Codeql queries.                                                               |
