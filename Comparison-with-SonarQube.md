@@ -34,4 +34,29 @@ Currently supported Language list <br><br>
 
 * Comments
 
+
+What is CodeQL
+CodeQL basically an analysis engine used by developers to automate security checks and security researchers for various analysis on vulnerabilities. This tool is developed by GitHub to automate security checks.
+
+#### How it works
+There are three Major components. 
+
+* The Engine
+* The Database
+* The Queries
+
+##### The Engine
+
+The core component that performs the core functionality. This includes everything from the lexical analysis lexing/tokenizing of the code, generating an Abstract Syntax Tree (AST), and generating the Control-Flow Graphs (CFG) & Data Flow Graphs (DFG).
+ 
+##### The Database
+
+During the parsing stage, CodeQL creates and stored all of the required data about the code which it needs to have for the analysis in a Database. This generates a large amount of data and facts about your codebase that can be used to query and identify items and flows in the code, such as security vulnerabilities.
+
+Both the Engine and Database working closely together in the form of the CLI 
+
+##### The Queries
+
+The Queries or QL (Query Language) are where developers or (security) researchers define what parts of the code they want to identify (Sources and Sinks) and create configurations for data flows to return the specified flows in an application they are looking for. CodeQL Queries are, at there core, a way of querying data from a CodeQL Database to return a set of result.
+
 ### Comparison with CodeQL
